@@ -420,7 +420,7 @@
   position: absolute;
   right: 0;
   top: 50%;
-  width: clamp(150px, 11vw, 220px);
+  width: clamp(150px, min(11vw, calc(220px + 50 * (100vw - 1920px) / 640)), 270px);   /* grows to 270px on a big monitor, like the text */
   aspect-ratio: 3 / 2;         /* every preview gets the same size... */
   object-fit: cover;           /* ...the image fills it and is trimmed, never stretched */
   opacity: 0;
